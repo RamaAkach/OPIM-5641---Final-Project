@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-01",
+  "run_date": "2026-12-02",
   "mode": "max_sharpe",
-  "vix": 21.96,
+  "vix": 19.26,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -21,12 +21,12 @@
     "e.l.f. Beauty": {
       "ticker": "ELF",
       "sector": "Beauty",
-      "weight": 0.1442
+      "weight": 0.1991
     },
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.2034
+      "weight": 0.2255
     },
     "Warner Music": {
       "ticker": "WMG",
@@ -41,12 +41,12 @@
     "Eli Lilly": {
       "ticker": "LLY",
       "sector": "Healthcare",
-      "weight": 0.104
+      "weight": 0.1248
     },
-    "Abbvie": {
-      "ticker": "ABBV",
+    "Pfizer": {
+      "ticker": "PFE",
       "sector": "Healthcare",
-      "weight": 0.1406
+      "weight": 0.0767
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Microsoft": {
       "ticker": "MSFT",
       "sector": "Tech",
-      "weight": 0.1578
+      "weight": 0.1239
     }
   },
-  "ann_return": 0.7551,
-  "ann_risk": 0.2259,
-  "sharpe": 3.121,
+  "ann_return": 0.8277,
+  "ann_risk": 0.2476,
+  "sharpe": 3.1405,
   "spy": {
-    "total_return": -0.0099,
-    "annualized_ret": -0.0263,
+    "total_return": -0.0016,
+    "annualized_ret": -0.0043,
     "max_drawdown": -0.1146,
-    "annualized_vol": 0.1772,
-    "sharpe": -0.431
+    "annualized_vol": 0.1768,
+    "sharpe": -0.307
   },
   "paper_trading": {
-    "portfolio_value": 10082.16,
-    "spy_value": 9419.35
+    "portfolio_value": 10081.82,
+    "spy_value": 9498.14
   },
   "golden_cross": {
     "LVMUY": "neutral",
@@ -80,7 +80,7 @@
     "NKE": "bearish",
     "LULU": "neutral",
     "EL": "neutral",
-    "ULTA": "bullish",
+    "ULTA": "neutral",
     "ELF": "neutral",
     "COTY": "bullish",
     "IPAR": "bullish",
@@ -90,14 +90,14 @@
     "IHRT": "bearish",
     "SIRI": "bullish",
     "UNH": "bearish",
-    "JNJ": "bullish",
+    "JNJ": "neutral",
     "LLY": "bullish",
     "PFE": "bearish",
-    "ABBV": "bullish",
+    "ABBV": "neutral",
     "AAPL": "bullish",
     "MSFT": "bearish",
     "NVDA": "bearish",
-    "META": "bearish",
+    "META": "neutral",
     "GOOGL": "bearish"
   }
 }
