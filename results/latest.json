@@ -1,77 +1,77 @@
 {
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-09",
   "mode": "max_sharpe",
-  "vix": 18.46,
+  "vix": 21.83,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
   "min_weight": 0.05,
   "max_weight": 0.4,
   "allocation": {
-    "Ralph Lauren": {
-      "ticker": "RL",
+    "LVMH": {
+      "ticker": "LVMUY",
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Tapestry": {
-      "ticker": "TPR",
+    "Ralph Lauren": {
+      "ticker": "RL",
       "sector": "Fashion",
       "weight": 0.05
     },
     "e.l.f. Beauty": {
       "ticker": "ELF",
       "sector": "Beauty",
-      "weight": 0.2524
+      "weight": 0.1586
     },
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.1922
+      "weight": 0.19
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.05
+      "weight": 0.1469
     },
     "Spotify": {
       "ticker": "SPOT",
       "sector": "Music",
-      "weight": 0.1219
+      "weight": 0.0739
     },
-    "Eli Lilly": {
-      "ticker": "LLY",
+    "Pfizer": {
+      "ticker": "PFE",
       "sector": "Healthcare",
-      "weight": 0.0669
+      "weight": 0.05
     },
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.0525
-    },
-    "Apple": {
-      "ticker": "AAPL",
-      "sector": "Tech",
-      "weight": 0.05
+      "weight": 0.0793
     },
     "Microsoft": {
       "ticker": "MSFT",
       "sector": "Tech",
-      "weight": 0.1141
+      "weight": 0.1513
+    },
+    "Meta": {
+      "ticker": "META",
+      "sector": "Tech",
+      "weight": 0.05
     }
   },
-  "ann_return": 0.8946,
-  "ann_risk": 0.2529,
-  "sharpe": 3.3395,
+  "ann_return": 0.7537,
+  "ann_risk": 0.2174,
+  "sharpe": 3.236,
   "spy": {
-    "total_return": -0.0086,
-    "annualized_ret": -0.0225,
+    "total_return": -0.0175,
+    "annualized_ret": -0.0457,
     "max_drawdown": -0.1146,
-    "annualized_vol": 0.1762,
-    "sharpe": -0.412
+    "annualized_vol": 0.1776,
+    "sharpe": -0.539
   },
   "paper_trading": {
-    "portfolio_value": 10146.64,
-    "spy_value": 9604.73
+    "portfolio_value": 10078.17,
+    "spy_value": 9450.47
   },
   "golden_cross": {
     "LVMUY": "neutral",
@@ -80,8 +80,8 @@
     "NKE": "bearish",
     "LULU": "neutral",
     "EL": "bullish",
-    "ULTA": "neutral",
-    "ELF": "neutral",
+    "ULTA": "bullish",
+    "ELF": "bullish",
     "COTY": "bullish",
     "IPAR": "bullish",
     "LYV": "bullish",
@@ -97,7 +97,7 @@
     "AAPL": "bullish",
     "MSFT": "bearish",
     "NVDA": "bearish",
-    "META": "neutral",
+    "META": "bullish",
     "GOOGL": "neutral"
   }
 }
