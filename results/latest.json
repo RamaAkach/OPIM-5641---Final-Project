@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-15",
+  "run_date": "2026-12-16",
   "mode": "max_sharpe",
   "vix": 24.61,
   "window_days": 60,
