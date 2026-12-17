@@ -13,18 +13,18 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Nike": {
-      "ticker": "NKE",
+    "Tapestry": {
+      "ticker": "TPR",
       "sector": "Fashion",
+      "weight": 0.05
+    },
+    "Estee Lauder": {
+      "ticker": "EL",
+      "sector": "Beauty",
       "weight": 0.05
     },
     "e.l.f. Beauty": {
       "ticker": "ELF",
-      "sector": "Beauty",
-      "weight": 0.05
-    },
-    "Coty": {
-      "ticker": "COTY",
       "sector": "Beauty",
       "weight": 0.05
     },
@@ -59,38 +59,38 @@
       "weight": 0.05
     }
   },
-  "ann_return": 0.5291,
-  "ann_risk": 0.1922,
-  "sharpe": 2.4928,
+  "ann_return": 0.5255,
+  "ann_risk": 0.1876,
+  "sharpe": 2.5351,
   "spy": {
-    "total_return": -0.1051,
-    "annualized_ret": -0.2574,
+    "total_return": -0.0952,
+    "annualized_ret": -0.2331,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1781,
-    "sharpe": -1.727
+    "annualized_vol": 0.1782,
+    "sharpe": -1.589
   },
   "paper_trading": {
-    "portfolio_value": 9323.25,
-    "spy_value": 8946.42
+    "portfolio_value": 9282.65,
+    "spy_value": 9044.9
   },
   "golden_cross": {
     "LVMUY": "neutral",
-    "RL": "bullish",
-    "TPR": "neutral",
+    "RL": "neutral",
+    "TPR": "bearish",
     "NKE": "bearish",
     "LULU": "bearish",
     "EL": "bullish",
     "ULTA": "neutral",
     "ELF": "bullish",
-    "COTY": "bullish",
+    "COTY": "neutral",
     "IPAR": "bullish",
     "LYV": "bullish",
     "WMG": "bullish",
     "SPOT": "bullish",
     "IHRT": "bearish",
-    "SIRI": "bullish",
+    "SIRI": "neutral",
     "UNH": "bearish",
-    "JNJ": "neutral",
+    "JNJ": "bearish",
     "LLY": "neutral",
     "PFE": "neutral",
     "ABBV": "neutral",

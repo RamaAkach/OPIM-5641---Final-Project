@@ -13,16 +13,16 @@
 | Warner Music | `WMG` | Music | **40.00%** | ✅ 1 |
 | Abbvie | `ABBV` | Healthcare | **20.00%** | ✅ 1 |
 | Ralph Lauren | `RL` | Fashion | **5.00%** | ✅ 1 |
-| Nike | `NKE` | Fashion | **5.00%** | ✅ 1 |
+| Tapestry | `TPR` | Fashion | **5.00%** | ✅ 1 |
+| Estee Lauder | `EL` | Beauty | **5.00%** | ✅ 1 |
 | e.l.f. Beauty | `ELF` | Beauty | **5.00%** | ✅ 1 |
-| Coty | `COTY` | Beauty | **5.00%** | ✅ 1 |
 | Spotify | `SPOT` | Music | **5.00%** | ✅ 1 |
 | Eli Lilly | `LLY` | Healthcare | **5.00%** | ✅ 1 |
 | Apple | `AAPL` | Tech | **5.00%** | ✅ 1 |
 | Meta | `META` | Tech | **5.00%** | ✅ 1 |
 
 **Stocks excluded (Y=0, X=0):**
-`LVMUY`, `TPR`, `LULU`, `EL`, `ULTA`, `IPAR`, `LYV`, `IHRT`, `SIRI`, `UNH`, `JNJ`, `PFE`, `MSFT`, `NVDA`, `GOOGL`
+`LVMUY`, `NKE`, `LULU`, `ULTA`, `COTY`, `IPAR`, `LYV`, `IHRT`, `SIRI`, `UNH`, `JNJ`, `PFE`, `MSFT`, `NVDA`, `GOOGL`
 
 ---
 
@@ -30,9 +30,9 @@
 
 | Metric | Our Portfolio | S&P 500 (SPY) |
 |--------|--------------|---------------|
-| Annualised Return | **52.91%** | -25.74% |
-| Annualised Risk   | 19.22% | 17.81% |
-| Sharpe Ratio      | **2.493** | -1.727 |
+| Annualised Return | **52.55%** | -23.31% |
+| Annualised Risk   | 18.76% | 17.82% |
+| Sharpe Ratio      | **2.535** | -1.589 |
 | Max Drawdown      | — | -11.62% |
 
 ---
@@ -41,9 +41,9 @@
 
 | Portfolio Value | SPY Value |
 |----------------|-----------|
-| **$9,323.25** | $8,946.42 |
+| **$9,282.65** | $9,044.90 |
 
-Return vs Buy-and-Hold SPY: **-6.77%** vs -10.54%
+Return vs Buy-and-Hold SPY: **-7.17%** vs -9.55%
 
 ---
 
@@ -56,22 +56,22 @@ Return vs Buy-and-Hold SPY: **-6.77%** vs -10.54%
 | Ticker | Signal |
 |--------|--------|
 | `LVMUY` | ⚪ Neutral |
-| `RL` | 🟢 Bullish |
-| `TPR` | ⚪ Neutral |
+| `RL` | ⚪ Neutral |
+| `TPR` | 🔴 Bearish |
 | `NKE` | 🔴 Bearish |
 | `LULU` | 🔴 Bearish |
 | `EL` | 🟢 Bullish |
 | `ULTA` | ⚪ Neutral |
 | `ELF` | 🟢 Bullish |
-| `COTY` | 🟢 Bullish |
+| `COTY` | ⚪ Neutral |
 | `IPAR` | 🟢 Bullish |
 | `LYV` | 🟢 Bullish |
 | `WMG` | 🟢 Bullish |
 | `SPOT` | 🟢 Bullish |
 | `IHRT` | 🔴 Bearish |
-| `SIRI` | 🟢 Bullish |
+| `SIRI` | ⚪ Neutral |
 | `UNH` | 🔴 Bearish |
-| `JNJ` | ⚪ Neutral |
+| `JNJ` | 🔴 Bearish |
 | `LLY` | ⚪ Neutral |
 | `PFE` | ⚪ Neutral |
 | `ABBV` | ⚪ Neutral |
