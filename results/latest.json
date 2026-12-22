@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-22",
   "mode": "max_sharpe",
-  "vix": 20.38,
+  "vix": 17.0,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -13,25 +13,25 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Nike": {
-      "ticker": "NKE",
+    "Tapestry": {
+      "ticker": "TPR",
       "sector": "Fashion",
       "weight": 0.05
-    },
-    "e.l.f. Beauty": {
-      "ticker": "ELF",
-      "sector": "Beauty",
-      "weight": 0.0806
     },
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
       "weight": 0.05
     },
+    "Inter Parfums": {
+      "ticker": "IPAR",
+      "sector": "Beauty",
+      "weight": 0.05
+    },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.3263
+      "weight": 0.3512
     },
     "Spotify": {
       "ticker": "SPOT",
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1971
+      "weight": 0.1767
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.096
+      "weight": 0.1222
     }
   },
-  "ann_return": 0.5022,
-  "ann_risk": 0.1887,
-  "sharpe": 2.396,
+  "ann_return": 0.4677,
+  "ann_risk": 0.1803,
+  "sharpe": 2.3166,
   "spy": {
-    "total_return": -0.0635,
-    "annualized_ret": -0.1597,
+    "total_return": -0.0483,
+    "annualized_ret": -0.1243,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1867,
-    "sharpe": -1.123
+    "annualized_vol": 0.1894,
+    "sharpe": -0.92
   },
   "paper_trading": {
-    "portfolio_value": 9314.12,
-    "spy_value": 9311.55
+    "portfolio_value": 9417.73,
+    "spy_value": 9757.54
   },
   "golden_cross": {
     "LVMUY": "bearish",
@@ -79,9 +79,9 @@
     "TPR": "bearish",
     "NKE": "bearish",
     "LULU": "bearish",
-    "EL": "bullish",
+    "EL": "neutral",
     "ULTA": "neutral",
-    "ELF": "bullish",
+    "ELF": "neutral",
     "COTY": "bearish",
     "IPAR": "neutral",
     "LYV": "bullish",
@@ -92,7 +92,7 @@
     "UNH": "bearish",
     "JNJ": "bearish",
     "LLY": "neutral",
-    "PFE": "neutral",
+    "PFE": "bearish",
     "ABBV": "neutral",
     "AAPL": "neutral",
     "MSFT": "bearish",
