@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "mode": "max_sharpe",
-  "vix": 17.0,
+  "vix": 17.35,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -18,20 +18,20 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Coty": {
-      "ticker": "COTY",
+    "Estee Lauder": {
+      "ticker": "EL",
       "sector": "Beauty",
       "weight": 0.05
     },
-    "Inter Parfums": {
-      "ticker": "IPAR",
+    "Coty": {
+      "ticker": "COTY",
       "sector": "Beauty",
       "weight": 0.05
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.3512
+      "weight": 0.3725
     },
     "Spotify": {
       "ticker": "SPOT",
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1767
+      "weight": 0.1554
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.1222
+      "weight": 0.1221
     }
   },
-  "ann_return": 0.4677,
-  "ann_risk": 0.1803,
-  "sharpe": 2.3166,
+  "ann_return": 0.5011,
+  "ann_risk": 0.1905,
+  "sharpe": 2.3679,
   "spy": {
-    "total_return": -0.0483,
-    "annualized_ret": -0.1243,
+    "total_return": -0.0519,
+    "annualized_ret": -0.1319,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1894,
-    "sharpe": -0.92
+    "annualized_vol": 0.1884,
+    "sharpe": -0.965
   },
   "paper_trading": {
-    "portfolio_value": 9417.73,
-    "spy_value": 9757.54
+    "portfolio_value": NaN,
+    "spy_value": 9720.46
   },
   "golden_cross": {
     "LVMUY": "bearish",
