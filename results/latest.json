@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-23",
+  "run_date": "2026-12-24",
   "mode": "max_sharpe",
-  "vix": 17.35,
+  "vix": 15.68,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -18,23 +18,23 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Estee Lauder": {
-      "ticker": "EL",
+    "Coty": {
+      "ticker": "COTY",
       "sector": "Beauty",
       "weight": 0.05
     },
-    "Coty": {
-      "ticker": "COTY",
+    "Inter Parfums": {
+      "ticker": "IPAR",
       "sector": "Beauty",
       "weight": 0.05
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.3725
+      "weight": 0.4
     },
-    "Spotify": {
-      "ticker": "SPOT",
+    "SiriusXM": {
+      "ticker": "SIRI",
       "sector": "Music",
       "weight": 0.05
     },
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1554
+      "weight": 0.1532
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.1221
+      "weight": 0.0968
     }
   },
-  "ann_return": 0.5011,
-  "ann_risk": 0.1905,
-  "sharpe": 2.3679,
+  "ann_return": 0.5548,
+  "ann_risk": 0.1757,
+  "sharpe": 2.8725,
   "spy": {
-    "total_return": -0.0519,
-    "annualized_ret": -0.1319,
+    "total_return": -0.0414,
+    "annualized_ret": -0.1061,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1884,
-    "sharpe": -0.965
+    "annualized_vol": 0.1889,
+    "sharpe": -0.826
   },
   "paper_trading": {
-    "portfolio_value": NaN,
-    "spy_value": 9720.46
+    "portfolio_value": 9587.69,
+    "spy_value": 9767.81
   },
   "golden_cross": {
     "LVMUY": "bearish",
@@ -81,20 +81,20 @@
     "LULU": "bearish",
     "EL": "neutral",
     "ULTA": "neutral",
-    "ELF": "neutral",
+    "ELF": "bearish",
     "COTY": "bearish",
-    "IPAR": "neutral",
+    "IPAR": "bearish",
     "LYV": "bullish",
     "WMG": "bullish",
-    "SPOT": "bullish",
+    "SPOT": "neutral",
     "IHRT": "bearish",
     "SIRI": "neutral",
     "UNH": "bearish",
     "JNJ": "bearish",
-    "LLY": "neutral",
+    "LLY": "bearish",
     "PFE": "bearish",
     "ABBV": "neutral",
-    "AAPL": "neutral",
+    "AAPL": "bearish",
     "MSFT": "bearish",
     "NVDA": "bearish",
     "META": "bullish",
