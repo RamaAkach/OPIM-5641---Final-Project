@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-24",
+  "run_date": "2026-12-25",
   "mode": "max_sharpe",
-  "vix": 15.68,
+  "vix": 14.82,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -18,13 +18,13 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Coty": {
-      "ticker": "COTY",
+    "Ulta Beauty": {
+      "ticker": "ULTA",
       "sector": "Beauty",
       "weight": 0.05
     },
-    "Inter Parfums": {
-      "ticker": "IPAR",
+    "Coty": {
+      "ticker": "COTY",
       "sector": "Beauty",
       "weight": 0.05
     },
@@ -33,8 +33,8 @@
       "sector": "Music",
       "weight": 0.4
     },
-    "SiriusXM": {
-      "ticker": "SIRI",
+    "Spotify": {
+      "ticker": "SPOT",
       "sector": "Music",
       "weight": 0.05
     },
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1532
+      "weight": 0.1335
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.0968
+      "weight": 0.1165
     }
   },
-  "ann_return": 0.5548,
-  "ann_risk": 0.1757,
-  "sharpe": 2.8725,
+  "ann_return": 0.6511,
+  "ann_risk": 0.1853,
+  "sharpe": 3.2434,
   "spy": {
-    "total_return": -0.0414,
-    "annualized_ret": -0.1061,
+    "total_return": -0.0362,
+    "annualized_ret": -0.0933,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1889,
-    "sharpe": -0.826
+    "annualized_vol": 0.1893,
+    "sharpe": -0.757
   },
   "paper_trading": {
-    "portfolio_value": 9587.69,
-    "spy_value": 9767.81
+    "portfolio_value": 9388.03,
+    "spy_value": 9684.84
   },
   "golden_cross": {
     "LVMUY": "bearish",
@@ -89,12 +89,12 @@
     "SPOT": "neutral",
     "IHRT": "bearish",
     "SIRI": "neutral",
-    "UNH": "bearish",
+    "UNH": "neutral",
     "JNJ": "bearish",
-    "LLY": "bearish",
+    "LLY": "neutral",
     "PFE": "bearish",
     "ABBV": "neutral",
-    "AAPL": "bearish",
+    "AAPL": "neutral",
     "MSFT": "bearish",
     "NVDA": "bearish",
     "META": "bullish",
