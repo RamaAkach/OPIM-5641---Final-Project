@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "mode": "max_sharpe",
   "vix": 14.82,
   "window_days": 60,
@@ -23,18 +23,18 @@
       "sector": "Beauty",
       "weight": 0.05
     },
-    "Coty": {
-      "ticker": "COTY",
+    "Inter Parfums": {
+      "ticker": "IPAR",
       "sector": "Beauty",
-      "weight": 0.05
+      "weight": 0.0527
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
       "weight": 0.4
     },
-    "Spotify": {
-      "ticker": "SPOT",
+    "SiriusXM": {
+      "ticker": "SIRI",
       "sector": "Music",
       "weight": 0.05
     },
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1335
+      "weight": 0.1476
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,22 +56,22 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.1165
+      "weight": 0.0997
     }
   },
-  "ann_return": 0.6511,
-  "ann_risk": 0.1853,
-  "sharpe": 3.2434,
+  "ann_return": 0.6096,
+  "ann_risk": 0.1731,
+  "sharpe": 3.2329,
   "spy": {
-    "total_return": -0.0362,
-    "annualized_ret": -0.0933,
+    "total_return": -0.0429,
+    "annualized_ret": -0.111,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1893,
-    "sharpe": -0.757
+    "annualized_vol": 0.1899,
+    "sharpe": -0.848
   },
   "paper_trading": {
-    "portfolio_value": 9388.03,
-    "spy_value": 9684.84
+    "portfolio_value": 9713.53,
+    "spy_value": 10131.56
   },
   "golden_cross": {
     "LVMUY": "bearish",
