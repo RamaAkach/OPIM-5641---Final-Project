@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-29",
   "mode": "max_sharpe",
-  "vix": 14.82,
+  "vix": 15.43,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -23,18 +23,18 @@
       "sector": "Beauty",
       "weight": 0.05
     },
-    "Inter Parfums": {
-      "ticker": "IPAR",
+    "Coty": {
+      "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.0527
+      "weight": 0.0636
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.4
+      "weight": 0.3301
     },
-    "SiriusXM": {
-      "ticker": "SIRI",
+    "Spotify": {
+      "ticker": "SPOT",
       "sector": "Music",
       "weight": 0.05
     },
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1476
+      "weight": 0.1673
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,31 +56,31 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.0997
+      "weight": 0.139
     }
   },
-  "ann_return": 0.6096,
-  "ann_risk": 0.1731,
-  "sharpe": 3.2329,
+  "ann_return": 0.6212,
+  "ann_risk": 0.1846,
+  "sharpe": 3.0951,
   "spy": {
-    "total_return": -0.0429,
-    "annualized_ret": -0.111,
+    "total_return": -0.0386,
+    "annualized_ret": -0.1012,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1899,
-    "sharpe": -0.848
+    "annualized_vol": 0.1908,
+    "sharpe": -0.792
   },
   "paper_trading": {
-    "portfolio_value": 9713.53,
-    "spy_value": 10131.56
+    "portfolio_value": 9501.22,
+    "spy_value": 9844.53
   },
   "golden_cross": {
     "LVMUY": "bearish",
     "RL": "neutral",
-    "TPR": "bearish",
+    "TPR": "neutral",
     "NKE": "bearish",
     "LULU": "bearish",
     "EL": "neutral",
-    "ULTA": "neutral",
+    "ULTA": "bearish",
     "ELF": "bearish",
     "COTY": "bearish",
     "IPAR": "bearish",
@@ -91,7 +91,7 @@
     "SIRI": "neutral",
     "UNH": "neutral",
     "JNJ": "bearish",
-    "LLY": "neutral",
+    "LLY": "bearish",
     "PFE": "bearish",
     "ABBV": "neutral",
     "AAPL": "neutral",
