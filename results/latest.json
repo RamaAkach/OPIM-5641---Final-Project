@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-29",
+  "run_date": "2026-12-30",
   "mode": "max_sharpe",
-  "vix": 15.43,
+  "vix": 15.55,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -26,12 +26,12 @@
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.0636
+      "weight": 0.0637
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.3301
+      "weight": 0.3303
     },
     "Spotify": {
       "ticker": "SPOT",
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.1673
+      "weight": 0.167
     },
     "Apple": {
       "ticker": "AAPL",
@@ -59,9 +59,9 @@
       "weight": 0.139
     }
   },
-  "ann_return": 0.6212,
-  "ann_risk": 0.1846,
-  "sharpe": 3.0951,
+  "ann_return": 0.6147,
+  "ann_risk": 0.1836,
+  "sharpe": 3.0749,
   "spy": {
     "total_return": -0.0386,
     "annualized_ret": -0.1012,
@@ -70,8 +70,8 @@
     "sharpe": -0.792
   },
   "paper_trading": {
-    "portfolio_value": 9501.22,
-    "spy_value": 9844.53
+    "portfolio_value": NaN,
+    "spy_value": NaN
   },
   "golden_cross": {
     "LVMUY": "bearish",
