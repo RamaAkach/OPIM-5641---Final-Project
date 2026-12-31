@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "mode": "max_sharpe",
-  "vix": 15.55,
+  "vix": 16.82,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -26,15 +26,15 @@
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.0637
+      "weight": 0.0644
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.3303
+      "weight": 0.37
     },
-    "Spotify": {
-      "ticker": "SPOT",
+    "SiriusXM": {
+      "ticker": "SIRI",
       "sector": "Music",
       "weight": 0.05
     },
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.167
+      "weight": 0.0929
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,18 +56,18 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.139
+      "weight": 0.1727
     }
   },
-  "ann_return": 0.6147,
-  "ann_risk": 0.1836,
-  "sharpe": 3.0749,
+  "ann_return": 0.6135,
+  "ann_risk": 0.1902,
+  "sharpe": 2.9626,
   "spy": {
-    "total_return": -0.0386,
-    "annualized_ret": -0.1012,
+    "total_return": -0.0351,
+    "annualized_ret": -0.0923,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1908,
-    "sharpe": -0.792
+    "annualized_vol": 0.1906,
+    "sharpe": -0.747
   },
   "paper_trading": {
     "portfolio_value": NaN,
@@ -79,7 +79,7 @@
     "TPR": "neutral",
     "NKE": "bearish",
     "LULU": "bearish",
-    "EL": "neutral",
+    "EL": "bearish",
     "ULTA": "bearish",
     "ELF": "bearish",
     "COTY": "bearish",
@@ -87,17 +87,17 @@
     "LYV": "bullish",
     "WMG": "bullish",
     "SPOT": "neutral",
-    "IHRT": "bearish",
-    "SIRI": "neutral",
+    "IHRT": "neutral",
+    "SIRI": "bullish",
     "UNH": "neutral",
     "JNJ": "bearish",
-    "LLY": "bearish",
+    "LLY": "neutral",
     "PFE": "bearish",
     "ABBV": "neutral",
     "AAPL": "neutral",
     "MSFT": "bearish",
     "NVDA": "bearish",
     "META": "bullish",
-    "GOOGL": "neutral"
+    "GOOGL": "bullish"
   }
 }
