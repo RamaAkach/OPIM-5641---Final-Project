@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "mode": "max_sharpe",
-  "vix": 16.82,
+  "vix": 17.69,
   "window_days": 60,
   "n_stocks_selected": 10,
   "n_stocks_pool": 25,
@@ -18,20 +18,20 @@
       "sector": "Fashion",
       "weight": 0.05
     },
-    "Ulta Beauty": {
-      "ticker": "ULTA",
-      "sector": "Beauty",
-      "weight": 0.05
-    },
     "Coty": {
       "ticker": "COTY",
       "sector": "Beauty",
-      "weight": 0.0644
+      "weight": 0.05
+    },
+    "Inter Parfums": {
+      "ticker": "IPAR",
+      "sector": "Beauty",
+      "weight": 0.05
     },
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.37
+      "weight": 0.4
     },
     "SiriusXM": {
       "ticker": "SIRI",
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.0929
+      "weight": 0.0565
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,18 +56,18 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.1727
+      "weight": 0.1935
     }
   },
-  "ann_return": 0.6135,
-  "ann_risk": 0.1902,
-  "sharpe": 2.9626,
+  "ann_return": 0.5188,
+  "ann_risk": 0.1855,
+  "sharpe": 2.5268,
   "spy": {
-    "total_return": -0.0351,
-    "annualized_ret": -0.0923,
+    "total_return": -0.0458,
+    "annualized_ret": -0.1194,
     "max_drawdown": -0.1162,
-    "annualized_vol": 0.1906,
-    "sharpe": -0.747
+    "annualized_vol": 0.1911,
+    "sharpe": -0.886
   },
   "paper_trading": {
     "portfolio_value": NaN,
@@ -87,16 +87,16 @@
     "LYV": "bullish",
     "WMG": "bullish",
     "SPOT": "neutral",
-    "IHRT": "neutral",
+    "IHRT": "bullish",
     "SIRI": "bullish",
     "UNH": "neutral",
-    "JNJ": "bearish",
+    "JNJ": "neutral",
     "LLY": "neutral",
     "PFE": "bearish",
-    "ABBV": "neutral",
+    "ABBV": "bullish",
     "AAPL": "neutral",
-    "MSFT": "bearish",
-    "NVDA": "bearish",
+    "MSFT": "neutral",
+    "NVDA": "neutral",
     "META": "bullish",
     "GOOGL": "bullish"
   }
