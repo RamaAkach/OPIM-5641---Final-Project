@@ -1,5 +1,5 @@
 {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "mode": "max_sharpe",
   "vix": 17.69,
   "window_days": 60,
@@ -31,7 +31,7 @@
     "Warner Music": {
       "ticker": "WMG",
       "sector": "Music",
-      "weight": 0.4
+      "weight": 0.3674
     },
     "SiriusXM": {
       "ticker": "SIRI",
@@ -46,7 +46,7 @@
     "Abbvie": {
       "ticker": "ABBV",
       "sector": "Healthcare",
-      "weight": 0.0565
+      "weight": 0.1056
     },
     "Apple": {
       "ticker": "AAPL",
@@ -56,27 +56,27 @@
     "Meta": {
       "ticker": "META",
       "sector": "Tech",
-      "weight": 0.1935
+      "weight": 0.177
     }
   },
-  "ann_return": 0.5188,
-  "ann_risk": 0.1855,
-  "sharpe": 2.5268,
+  "ann_return": 0.5136,
+  "ann_risk": 0.1787,
+  "sharpe": 2.595,
   "spy": {
-    "total_return": -0.0458,
-    "annualized_ret": -0.1194,
+    "total_return": -0.0459,
+    "annualized_ret": -0.1196,
     "max_drawdown": -0.1162,
     "annualized_vol": 0.1911,
-    "sharpe": -0.886
+    "sharpe": -0.888
   },
   "paper_trading": {
-    "portfolio_value": NaN,
-    "spy_value": NaN
+    "portfolio_value": 9565.31,
+    "spy_value": 9585.91
   },
   "golden_cross": {
     "LVMUY": "bearish",
     "RL": "neutral",
-    "TPR": "neutral",
+    "TPR": "bullish",
     "NKE": "bearish",
     "LULU": "bearish",
     "EL": "bearish",
@@ -89,7 +89,7 @@
     "SPOT": "neutral",
     "IHRT": "bullish",
     "SIRI": "bullish",
-    "UNH": "neutral",
+    "UNH": "bullish",
     "JNJ": "neutral",
     "LLY": "neutral",
     "PFE": "bearish",
